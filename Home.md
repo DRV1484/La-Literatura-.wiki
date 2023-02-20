@@ -6,6 +6,6 @@
 
 [Editorial Valdemar](http://www.valdemar.com/)
 
-[Literatura Europea ](https://www.literaturaeuropea.es/generos-subgeneros/enciclopedia/
+[Literatura Europea](https://www.literaturaeuropea.es/generos-subgeneros/enciclopedia/)
 
 [Zenda Libros](https://www.zendalibros.com/)
