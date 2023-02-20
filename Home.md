@@ -1,6 +1,11 @@
 [Cervantes Virtual ](https://www.cervantesvirtual.com/portales/literatura/)
 
-[POEMAS DEL ALMA](https://www.poemas-del-alma.com/)
+[Poemas del alma](https://www.poemas-del-alma.com/)
 
-[ESPEJO GÓTICO](http://elespejogotico.blogspot.com/)
+[Espejo Gótico](http://elespejogotico.blogspot.com/)
 
+[Editorial Valdemar](http://www.valdemar.com/)
+
+[Literatura Europea ](https://www.literaturaeuropea.es/generos-subgeneros/enciclopedia/
+
+[Zenda Libros](https://www.zendalibros.com/)
